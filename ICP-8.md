@@ -14,7 +14,7 @@ The approach that we used to complete this in class project (ICP 8) is to first 
 The workflow for our in class project (ICP 8). We first connected the LED lights with our power sources and Arduino so that we can upload the necessary instructions for our LED light. Then we connected our light and Arduino to our Raspberry Pie. We than modified the code in Python to send a message whenever a blinking occur on our LED light.
 
 ### Circuit Diagram
-
+<a href="http://tinypic.com?ref=sxc4fn" target="_blank"><img src="http://i68.tinypic.com/sxc4fn.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 ### Parameter
 For this in class project (ICP 8) we had to include Raspberry Pie. Which we had to configured from scratch; installing Node JS, Node Red and all of Node Red component which are needed to access Arduino to complete our task. We had to installed Python in Raspberry Pie so that we can transmit messages from our blinking LED light to the user interface which is the command line in this case. We had to enable some setting option for our access our Serial Port and I2C. We had to include VNC which allow us to view our Raspberry Pie device from our computer.
 
